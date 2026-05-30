@@ -60,9 +60,3 @@ jupyter notebook analysis.ipynb
 ```
 
 Run all cells in the notebook. The notebook will create a `charts/` directory and save the main figures there.
-
-## Resume Bullet
-
-**Market Event Study | Python, Pandas, NumPy**
-
-Analyzed ETF return and volatility behavior around CPI releases and FOMC decisions using Python, Pandas, and historical price data. Computed event-window returns, baseline volatility, and abnormal movement distributions across SPY, QQQ, and sector ETFs, summarizing findings with visualizations and limitations.
